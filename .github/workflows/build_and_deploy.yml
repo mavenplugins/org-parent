@@ -3,6 +3,11 @@ name: Maven build and deploy
 on:
   workflow_dispatch:
     inputs:
+      mavenVersion:
+        required: true
+        type: string
+        description: "Maven version to be used"
+        default: '3.9.16'
       dryrun_release_deployment:
         required: true
         default: false
@@ -35,5 +40,6 @@ jobs:
       # Note: A release version will NOT be relased to Maven Central by this workflow!
       # Releasing to Maven Central will be performed via Unleash workflow only
       deploy_snapshots_only: false
+      mavenVersion: ${{ inputs.mavenVersion }}
       dryrun_release_deployment: ${{ inputs.dryrun_release_deployment }}
     secrets: inherit

@@ -3,6 +3,11 @@ name: Maven unleash
 on:
   workflow_dispatch:
     inputs:
+      mavenVersion:
+        required: true
+        type: string
+        description: "Maven version to be used"
+        default: '3.9.16'
       releaseVersion:
         required: false
         type: string
@@ -38,6 +43,7 @@ jobs:
     uses: mavenplugins/reusable-gh-actions/.github/workflows/__maven_unleash.yml@master
     with:
       runner: ubuntu-latest
+      mavenVersion: ${{ inputs.mavenVersion }}
       releaseVersion: ${{ inputs.releaseVersion }}
       nextSnapshotVersion: ${{ inputs.nextSnapshotVersion }}
       releaseToMavenCentral: ${{ inputs.releaseToMavenCentral }}
@@ -51,6 +57,7 @@ jobs:
     uses: mavenplugins/reusable-gh-actions/.github/workflows/__maven_clean_deploy.yml@master
     with:
       runner: ubuntu-latest
+      mavenVersion: ${{ inputs.mavenVersion }}
       deploy_snapshots_only: true
 
     secrets: inherit
