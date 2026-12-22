@@ -119,7 +119,7 @@
     <version.antrun.ant-contrib>1.0b3</version.antrun.ant-contrib>
     <!-- Sonatype Maven Central Publishing Plugin version -->
     <groupId.central-publishing-maven-plugin>io.github.mavenplugins</groupId.central-publishing-maven-plugin>
-    <version.central-publishing-maven-plugin>1.3.1</version.central-publishing-maven-plugin>
+    <version.central-publishing-maven-plugin>1.4.0</version.central-publishing-maven-plugin>
     <!-- Unleash plugins related config -->
     <groupId.unleash.common>io.github.mavenplugins</groupId.unleash.common>
     <!-- Unleash Maven Plugin -->
