@@ -95,8 +95,8 @@
     <organization.snapshotNexusURL>${organization.baseNexusURL}/repository/maven-snapshots/</organization.snapshotNexusURL>
     <organization.stagingNexusURL>https://ossrh-staging-api.central.sonatype.com/service/local/staging/deploy/maven2/</organization.stagingNexusURL>
     <organization.commonNexusRepoId>organization_nexus</organization.commonNexusRepoId>
-    <organization.snapshotNexusRepoId>${organization.commonNexusRepoId}</organization.snapshotNexusRepoId>
-    <organization.releaseNexusRepoId>${organization.commonNexusRepoId}</organization.releaseNexusRepoId>
+    <organization.snapshotNexusRepoId>${organization.commonNexusRepoId}_snapshots</organization.snapshotNexusRepoId>
+    <organization.releaseNexusRepoId>${organization.commonNexusRepoId}_releases</organization.releaseNexusRepoId>
     <organization.stagingServerId>${organization.releaseNexusRepoId}</organization.stagingServerId>
     <!-- Apache Maven Plugin versions -->
     <version.maven>3.3.9</version.maven>
